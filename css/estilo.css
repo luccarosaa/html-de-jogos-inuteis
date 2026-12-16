@@ -85,3 +85,5 @@ progress{font:inherit;width:100%;height:34px;accent-color:#157c70}.gift{width:96
  @keyframes tremer{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
  @keyframes surpresa{from{transform:scale(.25)}to{transform:scale(1)}}
 }
+img, .opcoes img, .scene { -webkit-touch-callout:none; }
+img { -webkit-user-drag:none; user-select:none; -webkit-user-select:none; }
