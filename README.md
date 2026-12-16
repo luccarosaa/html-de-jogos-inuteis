@@ -1,13 +1,13 @@
-# HTML de Jogos Inúteis
+# Jogos Inúteis de HTML
 
-Pequena coleção de páginas interativas para brincar com JavaScript e elementos de uma página web. A página inicial apresenta links para jogos e experiências como Segredo, Jogo do Erro, calculadoras, Modificador de Texto e Respondendo.
+Abra [o fliperama](index.html) no navegador e escolha um dos oito jogos. Não é preciso instalar nada.
 
-## Como explorar
+Procure o botão certo entre 72 iguais no Jogo do Erro, tente pegar o Botão Fujão ou descubra o que acontece quando a barra chega a 99%. Também dá para abrir o Segredo, brincar de Respondendo e testar duas calculadoras.
 
-Abra [`index.html`](index.html) no navegador ou escolha diretamente um dos arquivos `.html` na raiz do repositório. Parte dos links da página inicial aponta para um antigo endereço da 000webhost, portanto esse menu pode não funcionar como navegação local. Nesse caso, abra o arquivo do exercício pelo próprio repositório.
+No [Modificador de Texto](modificador-de-texto.html), invente um jogo e monte a página dele com um dos cinco cenários. A prévia fica só no navegador e não publica o texto.
 
 ## Especificações técnicas
 
-- HTML para as páginas, CSS em [`css/`](css/) e JavaScript incorporado aos exercícios.
-- Imagens em [`img/`](img/).
-- Páginas estáticas, sem instalação de dependências ou compilação.
+- HTML, CSS e JavaScript, sem etapa de compilação.
+- Ilustrações em SVG e PNG. A interface limita o arraste e o menu de contexto sobre as imagens, sem impedir o acesso aos arquivos públicos.
+- Fonte Jersey 10 distribuída com a [licença SIL Open Font License](fontes/OFL.txt).
