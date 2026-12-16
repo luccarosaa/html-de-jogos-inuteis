@@ -1,79 +1,44 @@
-* {
-	margin: 0;
-	padding: 0;
-}
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora Simples | Jogos Inúteis</title><link rel="icon" href="img/controle-pixel.png"><link rel="stylesheet" href="css/estilo.css">
+</head><body data-jogo="calculadora-simples">
+<header><div class="wrap"><a class="brand" href="index.html"><img src="img/controle-pixel.png" alt="">Jogos Inúteis</a><nav><a href="index.html">Jogos</a><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a></nav></div></header>
+<main class="game wrap"><a class="back" href="index.html">Voltar aos jogos</a><h1>Calculadora Simples</h1><section class="calculadora" aria-label="Calculadora de quatro operações">
 
-.fundo {
-	background-image: linear-gradient(#d9006f, #744d98, #0038a8);
-	height: 100vh;
-	color: lavender;
-	font-family: Arial, Helvetica, sans-serif;
-	text-align: center;
-}
+            <input id="resultado" type="text" value="0" aria-label="Resultado" aria-live="polite" readonly>
 
-.fundo h1 {
-	padding-top: 40px;
-}
+            <div class="teclado">
+                <button class="acao" type="button" data-acao="limpar">C</button>
+                <button class="acao" type="button" data-acao="apagar" aria-label="Apagar último dígito">
+                    <svg width="30" height="22" viewBox="0 0 15 11" aria-hidden="true" fill="currentColor" shape-rendering="crispEdges">
+                        <path fill-rule="evenodd" d="M4 0h10v1h1v9h-1v1H4v-1H3V9H2V8H1V7H0V4h1V3h1V2h1V1h1zM5 1h9v9H5V9H4V8H3V7H2V6H1V5h1V4h1V3h1V2h1z"/>
+                        <path d="M6 3h2v1h1v1h1V4h1V3h2v1h-1v1h-1v1h1v1h1v1h-2V7h-1V6H9v1H8v1H6V7h1V6h1V5H7V4H6z"/>
+                    </svg>
+                </button>
+                <button class="operador" type="button" data-acao="raiz" aria-label="Raiz quadrada">√</button>
+                <button class="operador" type="button" data-operador="÷" aria-label="Dividir">÷</button>
 
-.calculadora {
-	position: absolute;
-	background-color: rgba(0,0,0,0.8);
-	left: 50%;
-	transform: translate(-50%, -50%);
-	border-radius: 15px;
-	margin-top: 250px;
-	padding-bottom: 5px;
-}
+                <button type="button" data-numero="7">7</button>
+                <button type="button" data-numero="8">8</button>
+                <button type="button" data-numero="9">9</button>
+                <button class="operador" type="button" data-operador="×" aria-label="Multiplicar">×</button>
 
-.calculadora h2 {
-	padding: 5px;
-	padding-top: 13px;
-} 
+                <button type="button" data-numero="4">4</button>
+                <button type="button" data-numero="5">5</button>
+                <button type="button" data-numero="6">6</button>
+                <button class="operador" type="button" data-operador="−" aria-label="Subtrair">−</button>
 
-.botao {
-	width: 50px;
-	height: 50px;
-	font-size: 25px;
-	cursor: pointer;
-	background-color: grey;
-	border: none;
-	color: #fff;
-	border-radius: 5px;
-	margin: 3px;
-}
+                <button type="button" data-numero="1">1</button>
+                <button type="button" data-numero="2">2</button>
+                <button type="button" data-numero="3">3</button>
+                <button class="operador" type="button" data-operador="+" aria-label="Somar">+</button>
 
-.botao:hover{
-	background-color: black;
-}
-
-.botao-fora {
-	width: 50px;
-	height: 50px;
-	font-size: 25px;
-	cursor: pointer;
-	background-color: rgb(31,31,31);
-	border: none;
-	color: #fff;
-	border-radius: 5px;
-	margin: 3px;
-}
-
-.botao-fora:hover{
-	background-color: black;
-}
-
-#resultado {
-	width: 240px;
-	height: 40px;
-	background-color: white;
-	margin: 5px;
-	margin-left: 19px;
-	margin-top: 15px;
-	margin-bottom: 25px;
-	text-align: right;
-	font-size: 25px;
-	color: black;
-	padding: 5px;
-	padding-top: 20px;	
-}
-
+                <button class="zero" type="button" data-numero="0">0</button>
+                <button type="button" data-acao="decimal">,</button>
+                <button class="igual" type="button" data-acao="calcular" aria-label="Calcular">=</button>
+            </div>
+        </section></main>
+<footer><div class="wrap"><span>Jogos Inúteis de HTML</span><span>Feito por Lucca Rosa</span></div></footer>
+<script src="js/calculadora.js"></script>
+</body></html>

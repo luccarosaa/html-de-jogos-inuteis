@@ -1,81 +1,29 @@
-<!DOCTYPE html>
-
-<html lang="pt-BR">
-<head>
-
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	
-	<link rel="icon" type="image/png" href="img/img-icone.png"/> 
-    <link href="css/estilo.css" type="text/css" rel="stylesheet">
-	
-	<title>Modificando Texto</title>
-	
-	<style>
-		body { font: 12pt Arial; background-color: #f1fbff; margin: 0; }
-		input { font-size: 12pt; padding: 10px; margin-top: 10px; background-color: #fffdf9; }
-		h1 { position: relative; margin-left: auto; margin-right: auto; padding: 10px; width: 700px; height: 40px; text-align: center; background-color: white; }
-		h2 { position: relative; margin-left: auto; margin-right: auto; padding: 10px; width: 1000px; height: 30px; text-align: center; color: grey;  margin-top: -30px; background-color: white; }
-		p { position: relative; margin-left: auto; margin-right: auto; padding: 10px; width: 1100px; height: 500px; text-align: justify; background-color: white; }
-	</style>
-	
-</head>
-
-<body>
-		
-	<div id="header">
-        <div id="logo">
-			<a href="https://html-de-jogos-inuteis.000webhostapp.com/index.html"><img id="logoImg" src="img/img-icone.png">
-            <h1 id="tituloLogo">Jogos Inúteis de HTML</h1></a>
-        </div>
-        <div id="menu">
-            <ul class="listaMenu">
-                <li><a href="https://html-de-jogos-inuteis.000webhostapp.com/sobre.html">Sobre Nós</a></li>
-                <li><a href="https://html-de-jogos-inuteis.000webhostapp.com/index.html">Jogos</a></li>
-                <li><a href="https://html-de-jogos-inuteis.000webhostapp.com/contato.html">Contato</a></li>
-            </ul>
-        </div>
-    </div><br><br>
-		
-		<br><hr>
-		<h1 id="titulo">Colocando seu texto num "site"</h1>
-		<br><br><br>
-		<h2 id="subtitulo">Sempre quis ter uma coisa sua numa página web? Agora você pode brincar com isso!</h2>
-		<hr>
-
-		<section>
-			<br>
-			<p id="resultado">Aqui vai aparecer o seu texto que você quer colocar...</p>
-		</section>
-	
-		<input type="button" value="Clicar para alterar" style="display: block; margin: 0 auto;" onclick="inicio()">
-		<br>
-		
-		<div style="color: red; text-align:center;">
-			Qualquer conteúdo digitado aqui NÃO será PUBLICADO na web! 
-		</div><br><br>
-		
-		<div style="background-color: grey; color: white; text-align:center;">
-			©️ Todos os direitos reservados. 
-		</div><br><br>
-		
-	<script>
-		function inicio()
-		{
-			window.alert('Qualquer conteúdo digitado aqui NÃO será PUBLICADO na web! Tudo estará APENAS no SEU NAVEGADOR.')
-			
-			var testando = window.prompt('Digite o texto que deseja aparecer no site')
-			var titulando = window.prompt('Agora mude o título do site')
-			var titulandos = window.prompt('Agora mude o subtítulo do site')
-			
-			var tes = window.document.getElementById('resultado')
-			tes.innerHTML = ""+testando+""
-			var tit = window.document.getElementById('titulo')
-			tit.innerHTML = ""+titulando+""
-			var tits = window.document.getElementById('subtitulo')
-			tits.innerHTML = ""+titulandos+""
-		}
-	</script>
-
-</body>
-</html>
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modificador de Texto | Jogos Inúteis</title><link rel="icon" href="img/controle-pixel.png"><link rel="stylesheet" href="css/estilo.css">
+<link rel="stylesheet" href="css/editor.css?v=2"></head><body data-jogo="modificador-de-texto">
+<header><div class="wrap"><a class="brand" href="index.html"><img src="img/controle-pixel.png" alt="">Jogos Inúteis</a><nav><a href="index.html">Jogos</a><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a></nav></div></header>
+<main class="game wrap editor"><a class="back" href="index.html">Voltar aos jogos</a><h1>Modificador de Texto</h1>
+<p>Invente um jogo e monte a página dele. Só você vê o resultado.</p>
+<div class="bancada">
+<form id="texto" autocomplete="off">
+<label>Título<input placeholder="O reino do cochilo" maxlength="60"></label>
+<label>Subtítulo<input placeholder="Acorde o rei. Ou deixe pra amanhã." maxlength="100"></label>
+<label>Texto<textarea rows="4" maxlength="600" placeholder="O castelo inteiro dormiu. Seu único item é um despertador sem pilhas."></textarea></label>
+<div class="acoes"><button>Ver minha página</button><button type="reset" class="quiet">Limpar</button></div>
+</form>
+<div class="montagem">
+<fieldset><legend>Escolha o fundo</legend><div class="opcoes"><label><input type="radio" name="fundo" value="vale" checked><img src="img/cenarios/vale.png" alt=""><span>Castelo</span></label>
+<label><input type="radio" name="fundo" value="ilha" ><img src="img/cenarios/ilha.png" alt=""><span>Praia</span></label>
+<label><input type="radio" name="fundo" value="orbita" ><img src="img/cenarios/foguete.png" alt=""><span>Espaço</span></label>
+<label><input type="radio" name="fundo" value="mar" ><img src="img/cenarios/mar.png" alt=""><span>Mar</span></label>
+<label><input type="radio" name="fundo" value="neve" ><img src="img/cenarios/neve.png" alt=""><span>Neve</span></label></div></fieldset>
+<div id="lugar"><article id="previa" data-fundo="vale" aria-label="Prévia da página">
+<img src="img/cenarios/vale.png" alt=""><div class="historia"><h2></h2><strong></strong><p></p></div>
+</article></div></div></div>
+<dialog aria-label="Minha página"><button id="editar">Voltar à edição</button></dialog>
+</main>
+<footer><div class="wrap"><span>Jogos Inúteis de HTML</span><span>Feito por Lucca Rosa</span></div></footer>
+<script src="js/editor.js"></script>
+</body></html>
